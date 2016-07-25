@@ -4,4 +4,4 @@ This package provides a simple mechanism to surround a code selection with gramm
 ## Usage
 
 ## Styles
-* [JavaScript style]()
+* [JavaScript style](https://github.com/b3by/surround-with/wiki/JavaScript-style)
