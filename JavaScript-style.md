@@ -25,7 +25,7 @@ if (/* condition */) {
 }
 ```
 
-Double selectiona
+Double selection
 ```
 if ($1) {
   $2
